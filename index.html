@@ -118,7 +118,7 @@ footer{padding:30px 6vw;color:var(--mu);font-size:13px;display:flex;justify-cont
 <div id="scenes">
  <div class="scene"><div><div class="n">01</div><div class="tag">A origem</div><h2>Tudo começa com um compromisso</h2><p>Transportar com excelência. Cada carga começa na nossa plataforma, com cuidado e organização.</p></div></div>
  <div class="scene"><div><div class="n">02</div><div class="tag">Cargas e encomendas</div><h2>Sua carga em movimento. Sua tranquilidade em primeiro lugar.</h2><ul><li>Transporte de cargas</li><li>Coleta de encomendas</li><li>Distribuição</li><li>Logística personalizada</li></ul></div></div>
- <div class="scene"><div><div class="n">03</div><div class="tag">Viagens e destinos</div><h2>Mais destinos. Mais conexões. Mais possibilidades.</h2><p>Rotas ligando o Sul, o Sudeste, o Centro-Oeste e o Norte/Nordeste do país.</p></div></div>
+ <div class="scene"><div><div class="n">03</div><div class="tag">Rotas e destinos</div><h2>Mais destinos. Mais conexões. Mais possibilidades.</h2><p>Rotas ligando o Sul, o Sudeste, o Centro-Oeste e o Norte/Nordeste do país.</p></div></div>
  <div class="scene"><div><div class="n">04</div><div class="tag">Tecnologia e segurança</div><h2>Cada trajeto planejado. Cada entrega acompanhada.</h2><p>Planejamento de rota e acompanhamento direto com nossa equipe pelo WhatsApp.</p></div></div>
  <div class="scene"><div><div class="n">05</div><div class="tag">Nosso compromisso</div><h2>Não transportamos apenas cargas. Conectamos pessoas, negócios e oportunidades.</h2></div></div>
 </div>
@@ -127,7 +127,6 @@ footer{padding:30px 6vw;color:var(--mu);font-size:13px;display:flex;justify-cont
 <div class="cards">
  <div class="card"><svg viewBox="0 0 48 48"><path d="M3 12h27v22H3zM30 20h9l6 7v7H30z"/><circle cx="12" cy="37" r="4"/><circle cx="37" cy="37" r="4"/></svg><h3>Transporte de cargas</h3><p>Fretes entre os estados atendidos, com planejamento e pontualidade.</p></div>
  <div class="card"><svg viewBox="0 0 48 48"><path d="M24 4l18 9v22l-18 9-18-9V13zM6 13l18 9 18-9M24 22v22"/></svg><h3>Encomendas e entregas</h3><p>Coleta e entrega de encomendas com cuidado em cada etapa.</p></div>
- <div class="card"><svg viewBox="0 0 48 48"><path d="M6 30c0-12 8-20 18-20s18 8 18 20zM4 36h40M14 36v4M34 36v4"/></svg><h3>Viagens e passageiros</h3><p>Transporte de passageiros com conforto e segurança.</p></div>
  <div class="card"><svg viewBox="0 0 48 48"><path d="M8 42V10h20v32M28 20h12v22M14 16h8M14 24h8M14 32h8"/></svg><h3>Transporte empresarial</h3><p>Atendimento sob medida para a rotina logística da sua empresa.</p></div>
  <div class="card"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="6"/><circle cx="8" cy="10" r="3"/><circle cx="40" cy="10" r="3"/><circle cx="24" cy="42" r="3"/><path d="M10 12l10 8M38 12L28 20M24 30v9"/></svg><h3>Logística e distribuição</h3><p>Organização de fluxo e distribuição de ponta a ponta.</p></div>
 </div></section>
@@ -149,7 +148,7 @@ footer{padding:30px 6vw;color:var(--mu);font-size:13px;display:flex;justify-cont
 
 <section id="orcamento"><div class="tag">Orçamento</div><h2 class="t">Solicite seu orçamento</h2>
 <form id="fm"><input id="nm" placeholder="Nome" required><input id="tl" placeholder="Telefone / WhatsApp" required>
-<select id="sv" class="f"><option>Transporte de cargas</option><option>Encomendas e entregas</option><option>Viagens e passageiros</option><option>Transporte empresarial</option><option>Logística e distribuição</option></select>
+<select id="sv" class="f"><option>Transporte de cargas</option><option>Encomendas e entregas</option><option>Transporte empresarial</option><option>Logística e distribuição</option></select>
 <input id="og" placeholder="Origem" required><input id="ds" placeholder="Destino" required>
 <textarea id="de" class="f" rows="4" placeholder="Descreva sua necessidade"></textarea>
 <button class="btn f" type="submit">Solicitar meu orçamento</button></form></section>
@@ -229,7 +228,6 @@ const K=[[/or[cç]amento|pre[cç]o|valor|quanto|cota/,'Para um orçamento precis
 [/rota|destino|estado|atende|regi[aã]o|rs|pr|sp|go|to|ma\b/,'Atendemos RS, PR, SP, GO, TO e MA. Veja a seção Rotas e destinos e clique nos pontos do mapa. Para outras cidades, confirme com nossa equipe.'],
 [/encomenda|pacote|caixa|coleta|entrega/,'Fazemos coleta e entrega de encomendas entre os estados atendidos. Informe origem, destino e o que será enviado para receber o orçamento.'],
 [/carga|frete|caminh/,'Realizamos transporte de cargas com planejamento de rota. Conte o tipo de carga, peso aproximado, origem e destino para a equipe avaliar.'],
-[/viagem|passageiro|passagem/,'Também oferecemos viagens e transporte de passageiros. Chame no WhatsApp com data, origem e destino para combinar os detalhes.'],
 [/prazo|demora|tempo|quando chega|rastre|acompanh/,'Os prazos variam conforme a rota. Para prazo e acompanhamento da sua entrega, nossa equipe responde pelo WhatsApp.'],
 [/empresa|empresarial|cnpj|contrato/,'Temos atendimento empresarial e logística sob medida. Fale com a equipe para montar a solução para a sua empresa.'],
 [/oi|ol[aá]|bom dia|boa tarde|boa noite|ajuda/,'Olá! Sou o assistente da RJ Cargas e Encomendas. Posso ajudar com orçamentos, rotas, encomendas, cargas e viagens. O que você precisa?'],
